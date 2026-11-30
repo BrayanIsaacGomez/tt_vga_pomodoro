@@ -22,11 +22,11 @@ project:
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
+  ui[0]: "start"
+  ui[1]: "stop"
+  ui[2]: "increment"
+  ui[3]: "decrement"
+  ui[4]: "change_preset"
   ui[5]: ""
   ui[6]: ""
   ui[7]: ""
